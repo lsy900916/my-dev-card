@@ -101,9 +101,13 @@ def main():
             </div>
             <h2>联系⽅式</h2>
             <div class="contact">
-                <p>
-                    <a href="{personal_info['contact']['github']}" target="_blank">GitHub</a> |
-                    <a href="{personal_info['contact']['linkedin']}" target="_blank">LinkedIn</a>
+                <p>"""
+    # 动态生成联系方式链接
+    contact_links = []
+    for platform, url in personal_info['contact'].items():
+        contact_links.append(f'<a href="{url}" target="_blank">{platform.title()}</a>')
+    html_content += " | ".join(contact_links)
+    html_content += """
                 </p>
             </div>
         </div>
