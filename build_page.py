@@ -1,17 +1,20 @@
 def main():
     # 个⼈信息配置
     personal_info = {
-        "name": "张三",
+        "name": "byl",
         "title": "AI Engineer",
         "description": "AI Engineer passionate about MLOps and automation.",
-        "skills": ["Python", "TensorFlow", "Git", "CI/CD", "Docker"],
+        "skills": ["Frontend","BackendEnd ","Python", "TensorFlow", "Git", "CI/CD", "Docker"],
         "projects": [
-            {"name": "项⽬⼀", "url": "https://github.com/yourusername/project1"},
-            {"name": "项⽬⼆", "url": "https://github.com/yourusername/project2"}
+            {"name": "会议系统", "url": "https://github.com/lsy900916/meeting-system"},
+             {"name": "homework", "url": "https://github.com/lsy900916/Xu-homework"},
+             {"name": "homework2", "url": "https://github.com/lsy900916/Xu-homework2"},
+             {"name": "homework3", "url": "https://github.com/lsy900916/Xu-homework3"}, 
+             {"name": "homework4", "url": "https://github.com/lsy900916/Xu-homework4"},
+            {"name": "个人页面", "url": "https://github.com/lsy900916/my-dev-card"}
         ],
         "contact": {
-            "github": "https://github.com/yourusername",
-            "linkedin": "https://linkedin.com/in/yourprofile"
+            "github": "https://github.com/lsy900916",
         }
     }
     # HTML模板
